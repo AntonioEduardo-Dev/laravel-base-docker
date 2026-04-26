@@ -6,7 +6,7 @@ A ideia principal é evitar perder tempo configurando ambiente toda vez que for 
 
 - PHP 8.3 (FPM)
 - Composer
-- MySQL 5.7
+- MySQL 8.0
 - Estrutura pronta para Laravel
 - EntryPoint automatizado
 
@@ -46,7 +46,7 @@ Configurar ambiente Laravel manualmente pode ser chato:
 - PHP 8.3 (FPM)
 - Composer
 - Laravel 11
-- MySQL 5.7
+- MySQL 8.0
 - Docker
 - Docker Compose
 
